@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhai Dooj Card</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fairwater+Script&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="slideshow-container">
+
+    <!-- Slide 1 -->
+    <div class="slide fade">
+      <div class="pallet">
+        <h1 class="floating-text">TO MY DEAR</h1>
+        <h1 class="highlight floating-text">SISTER</h1>
+        <h2 class="floating-text">HAPPY BAHI DOOJ SISSI</h2>
+        <p class="floating-text">
+          You’ve always been my biggest supporter, critic, and teaser 😄.<br>
+          I might not share everything with you, but never think I hide things from you.<br>
+          You’re the only sister who still talks to me and sends me reels 😂.<br>
+          I’m really lucky to have you as my sister ❤️.
+        </p>
+        <p class="emoji floating-text">💖😄😂❤️🌸🎉🥰✨💌</p>
+        <p class="emoji floating-text">😎😍😜🎁🍫🎶🌟🎈💜</p>
+        <a class="prev" onclick="changeSlide(-1)">❮</a>
+        <a class="next" onclick="changeSlide(1)">❯</a>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide fade">
+      <div class="pallet">
+        <h1 class="floating-text">A LETTER</h1>
+        <h1 class="highlight floating-text">FROM YOUR PAGOL DADA</h1>
+        <p class="center-bold highlight-small floating-text">Dear Niharika 💜</p>
+        <p class="floating-text">
+          Your life shines like your smile 🌸.<br>
+          Tui nijar paglami gola bojaye rak 😜
+        </p>
+        <p class="french-cursive floating-text">- With love, HIMA</p>
+        <img src="shinchan.png" class="floating-img top-right-img">
+        <img src="pic1.png" class="floating-img bottom-left-img">
+        <a class="prev" onclick="changeSlide(-1)">❮</a>
+        <a class="next" onclick="changeSlide(1)">❯</a>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide fade">
+      <div class="pallet">
+        <h1 class="highlight floating-text">MY PAGOL BON</h1>
+        <h2 class="floating-text">THANK YOU</h2>
+        <p class="floating-text">
+          Tor moton pagol bon jodi shob somoy pai,<br>
+          ar kobe jabi phuchka khate re 😋❤️
+        </p>
+        <img src="pic2.png" class="floating-img slide3-img">
+        <a class="prev" onclick="changeSlide(-1)">❮</a>
+        <a class="next" onclick="changeSlide(1)">❯</a>
+      </div>
+    </div>
+
+    <!-- Dots -->
+    <div style="text-align:center">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
